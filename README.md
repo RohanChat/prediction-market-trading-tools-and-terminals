@@ -4,7 +4,7 @@ Which tool fits depends on how many venues you trade. The terminals most traders
 
 A maintained directory of prediction market tools for Polymarket, Kalshi, Predict.fun, Limitless, Myriad, Hyperliquid, Manifold and the wider forecasting ecosystem. Every entry carries the venues it covers, whether it executes trades, its pricing, and a **status with a last-verified date**. Links are re-checked automatically every week; anything that stops resolving is flagged, not silently kept.
 
-**288 tools. 232 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
+**289 tools. 233 live or in beta. 8 shut down or expired. Last full verification: 2026-09-08.**
 
 The data lives in [`tools.json`](tools.json); this README is generated from it. To add or correct a tool, edit `tools.json` and open a pull request (see [CONTRIBUTING.md](CONTRIBUTING.md)). Descriptions state what a tool does; accuracy and profit claims are the vendor's, not ours.
 
@@ -15,7 +15,7 @@ The data lives in [`tools.json`](tools.json); this README is generated from it. 
 - [Arbitrage](#arbitrage) (7)
 - [Copy Trading & Portfolio](#copy-trading--portfolio) (6)
 - [Analytics & Whale Tracking](#analytics--whale-tracking) (42)
-- [Alerts](#alerts) (11)
+- [Alerts](#alerts) (12)
 - [AI Agents & Research](#ai-agents--research) (49)
 - [Data & APIs](#data--apis) (58)
 - [Dashboards](#dashboards) (12)
@@ -178,6 +178,7 @@ Alert tools push price moves, new markets and whale trades to Telegram, Discord,
 |---|---|---|---|---|---|
 | [alerts chat](https://alerts.chat/) | Telegram bot that sent user-defined price alerts for Polymarket and Kalshi markets. Site and X account are no longer reachable. | Polymarket, Kalshi | No | Not published | Unreachable · 2026-08-27 |
 | [ElonTweets Live](https://elontweets.live/) | Live counter of Elon Musk's posting pace with Telegram notifications, aimed at traders of Polymarket tweet-count markets. | Polymarket | No | Not published | Live · 2026-08-27 |
+| [ODDS/MATE](https://www.oddsmate.ai) | Conversational AI assistant on iMessage that compares odds across Polymarket, Kalshi, FanDuel, DraftKings and BetMGM, and sends whale, volume and line-move alerts by text. Also on X as @oddsmate_ai. | Polymarket, Kalshi, FanDuel, DraftKings, BetMGM | No | Not published | Live · 2026-12-04 |
 | [PolyAlertHub](https://polyalerthub.com/) | Polymarket alert and analytics service with whale, fresh wallet, smart money and price alerts by email or Telegram, plus a zero-markup trading terminal. | Polymarket | Yes | Free tier; paid plans not published on site | Live · 2026-08-27 |
 | [PolyIntel](https://t.me/PolyIntel_bot) | Telegram bot that scores Polymarket wallets for possible insider or whale behavior and posts periodic alerts with portfolio and probability context. | Polymarket | No | Not published | Unverified · 2026-08-27 |
 | [Polymarket JB Bot](https://t.me/polymarket_jb_bot) | Community Telegram bot by @123olp that sends Polymarket arbitrage alerts, order-book depth signals and a closing-market scanner, with tiered filtering and auto-translation. | Polymarket | No | Free | Unverified · 2026-08-27 |
